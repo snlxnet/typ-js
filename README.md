@@ -1,6 +1,18 @@
-# typ-js
+![typ-js](card.svg)
 
-(work in progress) JS wrapper for typst
+This is an snlx.net internal project, meaning it was made to be used
+in another one. This one is for
+[dyno](https://github.com/snlxnet/dyno)
+and acts as its
+Typst compiler wrapper.
+
+The alternative was to use
+typst_wasm or typst.ts
+but
+the first was wasn't working on Windows 7 Chrome
+and Safari 26 and the second is mostly built for the server.
+
+So this is a JS wrapper for typst
 
 ## Usage
 
@@ -28,5 +40,3 @@ typ.reset()
 - simple API
 - wide browser support
 
-I've stopped touching this months ago because I found typst-wasm.
-Restarting now because typst-wasm doesn't work in Safari if the server is HTTP.
